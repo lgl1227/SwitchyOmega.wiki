@@ -1,0 +1,1 @@
+[以下步骤用于 SwitchyOmega 配合 [GFWList 项目](https://github.com/gfwlist/gfwlist)使用的场合](https://github.com/FelisCatus/SwitchyOmega/wiki/GFWList)
